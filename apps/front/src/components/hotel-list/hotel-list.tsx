@@ -16,7 +16,11 @@ export const HotelList = () => {
                 {hotel.name}{" "}
                 {Array.from({ length: hotel.stars }).map(() => "*")}
               </h2>
-              <span className="hotel__stars">{hotel.stars}</span>
+              {hotel.rating && (
+                <span className="hotel__review">
+                  <span>{hotel.rating}</span> ({hotel.reviewCount})
+                </span>
+              )}
             </div>
             <p>{hotel.preview}</p>
           </div>

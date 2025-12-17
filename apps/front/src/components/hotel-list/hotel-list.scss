@@ -30,9 +30,13 @@
     justify-content: space-between;
   }
 
-  .hotel__stars {
+  .hotel__review {
     color: colors.$text-light;
     font-size: 14px;
+
+    span {
+      font-weight: bold;
+    }
   }
 
 }
