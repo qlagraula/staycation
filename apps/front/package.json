@@ -1,0 +1,35 @@
+{
+  "name": "web",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite dev",
+    "build": "vite build",
+    "serve": "vite preview",
+    "start": "vite",
+    "check-types": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@orpc/client": "catalog:",
+    "@orpc/server": "catalog:",
+    "@orpc/tanstack-query": "^1.12.2",
+    "@staycation/api": "workspace:*",
+    "@tanstack/react-query": "^5.90.12",
+    "dotenv": "catalog:",
+    "react": "19.2.3",
+    "react-dom": "19.2.3",
+    "zod": "catalog:"
+  },
+  "devDependencies": {
+    "@staycation/config": "workspace:*",
+    "@tanstack/react-query-devtools": "^5.91.1",
+    "@types/node": "^22.13.13",
+    "@types/react": "19.2.7",
+    "@types/react-dom": "19.2.3",
+    "@vitejs/plugin-react": "^4.3.4",
+    "sass": "^1.97.0",
+    "typescript": "catalog:",
+    "vite": "^6.2.2"
+  }
+}

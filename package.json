@@ -10,6 +10,8 @@
     "check": "oxlint",
     "dev": "pnpm -r dev",
     "build": "pnpm -r build",
+    "format": "oxfmt",
+    "lint": "oxlint",
     "check-types": "pnpm -r check-types",
     "dev:native": "pnpm --filter native dev",
     "dev:web": "pnpm --filter web dev",
@@ -24,9 +26,10 @@
     "zod": "catalog:"
   },
   "devDependencies": {
+    "@types/node": "^22.13.11",
+    "oxfmt": "^0.18.0",
     "oxlint": "^1.32.0",
-    "typescript": "catalog:",
-    "@types/node": "^22.13.11"
+    "typescript": "catalog:"
   },
   "packageManager": "pnpm@10.20.0"
 }
