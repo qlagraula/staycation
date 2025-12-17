@@ -64,6 +64,8 @@ A few key points to help you through styling:
 8. If a package is not available on the current sale date, fetch its lowest opening price on the most recent sale date it has availabilites on (careful, it's a windowed lookup ;)). Display these availabilities in grey on the package card.
 9. (no code) How would you implement a caching strategy for this app?
 
+Split api call to retrieve review and price to be able to cache review stats. Add indexes on hotelId.
+
 ### Appendix
 
 #### Expected hotel model
