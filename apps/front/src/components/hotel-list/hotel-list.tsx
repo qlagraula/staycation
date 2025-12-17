@@ -12,7 +12,10 @@ export const HotelList = () => {
           <img src={hotel.pictureId} alt={hotel.name} />
           <div className="hotel__info">
             <div className="hotel__title">
-              <h2>{hotel.name}</h2>
+              <h2>
+                {hotel.name}{" "}
+                {Array.from({ length: hotel.stars }).map(() => "*")}
+              </h2>
               <span className="hotel__stars">{hotel.stars}</span>
             </div>
             <p>{hotel.preview}</p>
