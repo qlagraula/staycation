@@ -1,14 +1,16 @@
-import { Header } from "@/components/header/header";
+import { Header } from "@/components/header/header"
+import { HotelList } from "@/components/hotel-list/hotel-list"
+import "./styles/app.scss"
 
 function App() {
   return (
     <div className="app">
       <Header />
       <div className="app__body">
-        <h1>Your code goes here.</h1>
+        <HotelList />
       </div>
     </div>
-  );
+  )
 }
 
-export default App;
+export default App

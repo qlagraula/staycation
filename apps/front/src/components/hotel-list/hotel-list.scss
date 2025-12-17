@@ -1,0 +1,38 @@
+@use "@/styles/colors";
+
+
+.hotel__list {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 16px;
+}
+
+.hotel__item {
+  display: flex;
+  flex-direction: column;
+  flex: 50%;
+  gap: 16px;
+
+  img {
+    border-radius: 8px;
+    width: 100%;
+    height: auto;
+  }
+
+  .hotel__info {
+    display: flex;
+    flex-direction: column;
+    gap: 8px
+  }
+
+  .hotel__title {
+    display: flex;
+    justify-content: space-between;
+  }
+
+  .hotel__stars {
+    color: colors.$text-light;
+    font-size: 14px;
+  }
+
+}
