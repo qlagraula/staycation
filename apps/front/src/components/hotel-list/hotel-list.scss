@@ -4,7 +4,8 @@
 .hotel__list {
   display: grid;
   grid-template-columns: repeat(2, 1fr);
-  gap: 16px;
+  row-gap: 32px;
+  column-gap: 16px;
 }
 
 .hotel__item {
@@ -39,4 +40,29 @@
     }
   }
 
+  .hotel__prices {
+    display: flex;
+    align-items: center;
+    flex-direction: row;
+    gap: 4px;
+
+    .hotel__discountPrice {
+      font-weight: bold;
+
+
+    }
+
+    .hotel__price {
+      text-decoration: line-through;
+      color: colors.$text-light;
+    }
+
+    .hotel__discountPercentage {
+      background-color: colors.$primary;
+      padding: 4px;
+      color: white;
+      border-radius: 4px;
+      font-weight: bold;
+    }
+  }
 }

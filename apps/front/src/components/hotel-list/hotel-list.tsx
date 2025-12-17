@@ -5,6 +5,7 @@ import "./hotel-list.scss"
 export const HotelList = () => {
   const hotels = useQuery(orpc.hotel.getAll.queryOptions())
 
+  console.log(hotels.data)
   return (
     <section className="hotel__list">
       {hotels.data?.map((hotel) => (
@@ -23,6 +24,15 @@ export const HotelList = () => {
               )}
             </div>
             <p>{hotel.preview}</p>
+            <div className="hotel__prices">
+              <span className="hotel__discountPrice">
+                {hotel.discountPrice}€
+              </span>
+              <span className="hotel__price">{hotel.price}€</span>
+              <span className="hotel__discountPercentage">
+                -{hotel.discountPercentage}%
+              </span>
+            </div>
           </div>
         </article>
       ))}
